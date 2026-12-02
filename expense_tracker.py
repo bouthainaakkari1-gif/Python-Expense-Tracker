@@ -22,7 +22,7 @@ def show_total():
 
 def main():
    while True:
-      print("\n===== SUIVI DES DEPENSES =====")
+      print("\n===== SMART EXPENSE TRACKER =====")
       print("1. Ajouter une depense")
       print("2. Afficher les depenses")
       print("3. Afficher le total")
